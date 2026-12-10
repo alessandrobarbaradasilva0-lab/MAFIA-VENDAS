@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAFIA XITS</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: #080808;
+    color: white;
+}
+
+/* PÁGINA INICIAL */
+
+#inicio {
+    min-height: 100vh;
+    background: url("35646.jpg") center/cover fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    padding: 30px 20px;
+    background: rgba(0,0,0,0.88);
+    border: 2px solid #ffcc00;
+    border-radius: 18px;
+    box-shadow: 0 0 25px #ffcc00;
+    text-align: center;
+}
+
+h1 {
+    color: #ffcc00;
+    font-size: 40px;
+    text-shadow: 0 0 15px #ffcc00;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.botao {
+    display: block;
+    width: 100%;
+    padding: 17px 10px;
+    margin: 13px 0;
+    background: linear-gradient(90deg,#ffcc00,#ff9900);
+    color: black;
+    font-size: 17px;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px #ffcc00;
+}
+
+footer {
+    color: #aaa;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* PÁGINA DO GRUPO */
+
+#grupo {
+    display: none;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background:
+    linear-gradient(rgba(0,0,20,.85),rgba(0,0,20,.92)),
+    repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 3px,
+        rgba(0,150,255,.1) 4px
+    ),
+    #020817;
+}
+
+.grupo-container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    background: rgba(0,10,30,.9);
+    border: 2px solid #008cff;
+    border-radius: 20px;
+    padding: 35px 20px;
+    box-shadow: 0 0 25px #008cff;
+}
+
+.grupo-container h1 {
+    color: #00aaff;
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px #008cff;
+}
+
+.grupo-container p {
+    margin-bottom: 15px;
+    color: #aaa;
+}
+
+.link {
+    display: block;
+    background: #061c36;
+    border: 1px solid #008cff;
+    color: #00c8ff;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    word-break: break-all;
+    margin-bottom: 20px;
+}
+
+.copiar {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(90deg,#006eff,#00c8ff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #008cff;
+}
+
+.copiar:hover {
+    background: #004dcc;
+}
+
+.chamada {
+    color: #00c8ff !important;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 22px;
+    text-shadow: 0 0 12px #008cff;
+}
+
+#mensagem {
+    color: #00ff99;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.voltar {
+    display: inline-block;
+    margin-top: 25px;
+    color: #00aaff;
+    cursor: pointer;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- INÍCIO -->
+
+<section id="inicio">
+<div class="container">
+
+    <h1>MAFIA</h1>
+    <p class="subtitulo">CENTRAL DE XITS</p>
+
+    <button class="botao" onclick="abrirGrupo()">PROXY SANDROMODZ</button>
+
+    <button class="botao" onclick="abrirGrupo()">PAINEL URIEL</button>
+
+    <button class="botao" onclick="abrirGrupo()">PAINEL GRANJEIRO</button>
+
+    <button class="botao" onclick="abrirGrupo()">HOLOGRAMA</button>
+
+    <button class="botao" onclick="abrirGrupo()">DRIP WIRE</button>
+
+    <button class="botao" onclick="abrirGrupo()">AUXÍLIO DE MIRA</button>
+
+    <footer>© MAFIA XITS - TODOS OS DIREITOS RESERVADOS</footer>
+
+</div>
+</section>
+
+<!-- PÁGINA DO GRUPO -->
+
+<section id="grupo">
+<div class="grupo-container">
+
+    <h1>GRUPO DE XITS</h1>
+
+    <p>LINK OFICIAL DO GRUPO:</p>
+
+    <div class="link" id="linkGrupo">
+    https://chat.whatsapp.com/CXCIO20HE2kECmGRwKZcRH?s=cl&p=a&mlu=4&ilr=4&iam=0
+    </div>
+
+    <button class="copiar" onclick="copiarLink()">
+        📋 COPIAR LINK
+    </button>
+
+    <div id="mensagem"></div>
+
+    <p class="chamada">
+        GARANTA SEU XIT NO GRUPO!
+    </p>
+
+    <span class="voltar" onclick="voltarInicio()">
+        ← VOLTAR AO INÍCIO
+    </span>
+
+</div>
+</section>
+
+<script>
+
+function abrirGrupo() {
+    document.getElementById("inicio").style.display = "none";
+    document.getElementById("grupo").style.display = "flex";
+}
+
+function voltarInicio() {
+    document.getElementById("grupo").style.display = "none";
+    document.getElementById("inicio").style.display = "flex";
+}
+
+async function copiarLink() {
+
+    const link = "https://chat.whatsapp.com/CXCIO20HE2kECmGRwKZcRH?s=cl&p=a&mlu=4&ilr=4&iam=0";
+
+    const mensagem = document.getElementById("mensagem");
+
+    try {
+        await navigator.clipboard.writeText(link);
+        mensagem.innerText = "✓ LINK COPIADO COM SUCESSO!";
+    } catch (erro) {
+        const campo = document.createElement("textarea");
+        campo.value = link;
+        document.body.appendChild(campo);
+        campo.select();
+        document.execCommand("copy");
+        campo.remove();
+        mensagem.innerText = "✓ LINK COPIADO!";
+    }
+}
+
+</script>
+
+</body>
+</html>
